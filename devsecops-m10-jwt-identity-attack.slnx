@@ -1,0 +1,38 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="docs/01-protocolo-jwt.md" />
+    <File Path="docs/02-laboratorio.md" />
+    <File Path="docs/03-fases-del-ataque.md" />
+    <File Path="docs/04-impacto.md" />
+    <File Path="docs/05-deteccion.md" />
+    <File Path="docs/06-mitigacion.md" />
+    <File Path="docs/07-conclusiones.md" />
+  </Folder>
+  <Folder Name="/Elementos de la solución/">
+    <File Path=".dockerignore" />
+    <File Path="docker-compose.yml" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/media/">
+    <File Path="media/auth-failed.png" />
+    <File Path="media/auth-passed.png" />
+    <File Path="media/auth-secure.png" />
+    <File Path="media/build.png" />
+    <File Path="media/docker-compose.png" />
+    <File Path="media/docker-desktop.png" />
+    <File Path="media/login.png" />
+    <File Path="media/modify-token.png" />
+    <File Path="media/profile.png" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/SecureJwtApi/SecureJwtApi.csproj" />
+    <Project Path="src/VulnerableJwtApi/VulnerableJwtApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SecureJwtApi.Tests/SecureJwtApi.Tests.csproj" />
+    <Project Path="tests/VulnerableJwtApi.Tests/VulnerableJwtApi.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/jwt-token-manipulator/jwt-token-manipulator.csproj" />
+  </Folder>
+</Solution>

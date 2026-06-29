@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+TestResults/
+coverage/
+.coverage
+*.trx
+*.nupkg
+*.snupkg
+Dockerfile.user
+.env

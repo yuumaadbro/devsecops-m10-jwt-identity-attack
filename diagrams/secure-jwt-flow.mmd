@@ -1,0 +1,14 @@
+flowchart TD
+    A[Cliente envia JWT] --> B[API segura recibe Authorization Bearer]
+    B --> C[Separar header payload signature]
+    C --> D[Validar algoritmo permitido HS256]
+    D --> E[Recalcular firma con clave del servidor]
+    E --> F{Firma coincide?}
+    F -->|No| G[401 Unauthorized]
+    F -->|Si| H[Validar issuer]
+    H --> I[Validar audience]
+    I --> J[Validar exp y nbf]
+    J --> K[Leer claims confiables]
+    K --> L{role es admin?}
+    L -->|No| M[403 Forbidden]
+    L -->|Si| N[200 OK /admin]

@@ -1,0 +1,11 @@
+flowchart TD
+    A[Usuario normal] --> B[POST /login en API vulnerable]
+    B --> C[JWT legitimo con role=user]
+    C --> D[Decodificar header y payload]
+    D --> E[Modificar claim role a admin]
+    E --> F[Conservar firma original invalida]
+    F --> G[GET /admin con token manipulado]
+    G --> H{API vulnerable verifica firma?}
+    H -->|No| I[Confia en role=admin del payload]
+    I --> J[Acceso administrativo indebido]
+    H -->|Si| K[Token rechazado]

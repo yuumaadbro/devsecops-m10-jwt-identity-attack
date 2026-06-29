@@ -1,0 +1,24 @@
+@baseUrl = http://localhost:5001
+@token = sustituir_por_token
+@tamperedToken = sustituir_por_token_manipulado
+
+### Login como usuario normal
+POST {{baseUrl}}/login
+Content-Type: application/json
+
+{
+  "username": "user",
+  "password": "password"
+}
+
+### Perfil con token original
+GET {{baseUrl}}/profile
+Authorization: Bearer {{token}}
+
+### Admin con token original de usuario: debe fallar con 403
+GET {{baseUrl}}/admin
+Authorization: Bearer {{token}}
+
+### Admin con token manipulado: la API vulnerable lo acepta indebidamente
+GET {{baseUrl}}/admin
+Authorization: Bearer {{tamperedToken}}
